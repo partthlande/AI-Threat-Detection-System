@@ -1,0 +1,18 @@
+threat,severity
+sql injection,high
+sql injection attack,high
+sql injection detected,high
+ddos attack,high
+distributed denial of service,high
+brute force login,medium
+multiple failed logins,medium
+password guessing attack,medium
+malware detected,high
+ransomware attack,high
+phishing email,medium
+suspicious login,medium
+normal traffic,low
+user login successful,low
+system healthy,low
+file uploaded,low
+connection established,low
